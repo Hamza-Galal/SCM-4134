@@ -1,0 +1,17 @@
+{
+  "assignmentNumber": 4134,
+  "namespace": "scm-4134",
+  "repository": "SCM-4134",
+  "project": "Training",
+  "serviceA": "Enrolment Service",
+  "serviceB": "Seat Capacity Service",
+  "businessRules": {
+    "oneActiveEnrolmentPerTeamPerCourse": true,
+    "maxSeatsPerEnrolment": 5
+  },
+  "initialCapacity": {
+    "4134-R1": 4154,
+    "4134-R2": 4159,
+    "4134-R3": 4164
+  }
+}
