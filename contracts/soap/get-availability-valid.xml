@@ -1,0 +1,9 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:av="http://scm4134.example.com/availability">
+  <soapenv:Header/>
+  <soapenv:Body>
+    <av:GetAvailabilityRequest>
+      <av:resourceId>4134-R1</av:resourceId>
+    </av:GetAvailabilityRequest>
+  </soapenv:Body>
+</soapenv:Envelope>
