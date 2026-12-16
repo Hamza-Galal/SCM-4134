@@ -1,0 +1,1 @@
+<SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"><SOAP-ENV:Header/><SOAP-ENV:Body><ns2:GetAvailabilityResponse xmlns:ns2="http://scm4134.example.com/availability"><ns2:resourceId>4134-R1</ns2:resourceId><ns2:remainingCapacity>4154</ns2:remainingCapacity></ns2:GetAvailabilityResponse></SOAP-ENV:Body></SOAP-ENV:Envelope>
