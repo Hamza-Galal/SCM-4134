@@ -1,0 +1,38 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: seat-capacity-service
+  namespace: scm-4134
+  labels:
+    app: seat-capacity-service
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: seat-capacity-service
+  template:
+    metadata:
+      labels:
+        app: seat-capacity-service
+    spec:
+      containers:
+        - name: seat-capacity-service
+          image: scm-4134-seat-capacity-service:1.0.0
+          imagePullPolicy: IfNotPresent
+          ports:
+            - name: grpc
+              containerPort: 9090
+            - name: http
+              containerPort: 8081
+          readinessProbe:
+            httpGet:
+              path: /actuator/health
+              port: http
+            initialDelaySeconds: 15
+            periodSeconds: 5
+          livenessProbe:
+            httpGet:
+              path: /actuator/health
+              port: http
+            initialDelaySeconds: 40
+            periodSeconds: 10

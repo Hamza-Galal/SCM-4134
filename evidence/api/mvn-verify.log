@@ -1,0 +1,242 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Detecting the operating system and CPU architecture
+[INFO] ------------------------------------------------------------------------
+[INFO] os.detected.name: windows
+[INFO] os.detected.arch: x86_64
+[INFO] os.detected.bitness: 64
+[INFO] os.detected.version: 10.0
+[INFO] os.detected.version.major: 10
+[INFO] os.detected.version.minor: 0
+[INFO] os.detected.classifier: windows-x86_64
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] scm-4134                                                           [pom]
+[INFO] contracts                                                          [jar]
+[INFO] service-b-seat-capacity                                            [jar]
+[INFO] service-a-enrolment                                                [jar]
+[INFO] 
+[INFO] ------------------------< com.scm4134:scm-4134 >------------------------
+[INFO] Building scm-4134 1.0.0                                            [1/4]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ scm-4134 ---
+[INFO] 
+[INFO] -----------------------< com.scm4134:contracts >------------------------
+[INFO] Building contracts 1.0.0                                           [2/4]
+[INFO]   from contracts\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ contracts ---
+[INFO] Deleting C:\Users\hamza\Desktop\SCM-4134\contracts\target
+[INFO] 
+[INFO] --- protobuf:0.6.1:compile (default) @ contracts ---
+[INFO] Compiling 1 proto file(s) to C:\Users\hamza\Desktop\SCM-4134\contracts\target\generated-sources\protobuf\java
+[INFO] 
+[INFO] --- protobuf:0.6.1:compile-custom (default) @ contracts ---
+[INFO] Compiling 1 proto file(s) to C:\Users\hamza\Desktop\SCM-4134\contracts\target\generated-sources\protobuf\grpc-java
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ contracts ---
+[INFO] skip non existing resourceDirectory C:\Users\hamza\Desktop\SCM-4134\contracts\src\main\resources
+[INFO] skip non existing resourceDirectory C:\Users\hamza\Desktop\SCM-4134\contracts\src\main\resources
+[INFO] Copying 1 resource from src\main\proto to target\classes
+[INFO] Copying 1 resource from src\main\proto to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ contracts ---
+[INFO] Recompiling the module because of added or removed source files.
+[INFO] Compiling 18 source files with javac [debug parameters release 21] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ contracts ---
+[INFO] skip non existing resourceDirectory C:\Users\hamza\Desktop\SCM-4134\contracts\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ contracts ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ contracts ---
+[INFO] No tests to run.
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ contracts ---
+[INFO] Building jar: C:\Users\hamza\Desktop\SCM-4134\contracts\target\contracts-1.0.0.jar
+[INFO] 
+[INFO] ----------------< com.scm4134:service-b-seat-capacity >-----------------
+[INFO] Building service-b-seat-capacity 1.0.0                             [3/4]
+[INFO]   from service-b-seat-capacity\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ service-b-seat-capacity ---
+[INFO] Deleting C:\Users\hamza\Desktop\SCM-4134\service-b-seat-capacity\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ service-b-seat-capacity ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ service-b-seat-capacity ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 6 source files with javac [debug parameters release 21] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ service-b-seat-capacity ---
+[INFO] skip non existing resourceDirectory C:\Users\hamza\Desktop\SCM-4134\service-b-seat-capacity\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ service-b-seat-capacity ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 3 source files with javac [debug parameters release 21] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ service-b-seat-capacity ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.scm4134.capacity.AssignmentConfigConsistencyTest
+17:50:45.909 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.scm4134.capacity.AssignmentConfigConsistencyTest]: AssignmentConfigConsistencyTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+17:50:46.123 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.scm4134.capacity.SeatCapacityApplication for test class com.scm4134.capacity.AssignmentConfigConsistencyTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.5)
+
+2026-12-16T17:50:46.996+02:00  INFO 23740 --- [seat-capacity-service] [           main] c.s.c.AssignmentConfigConsistencyTest    : Starting AssignmentConfigConsistencyTest using Java 21.0.12 with PID 23740 (started by hamza in C:\Users\hamza\Desktop\SCM-4134\service-b-seat-capacity)
+2026-12-16T17:50:46.998+02:00  INFO 23740 --- [seat-capacity-service] [           main] c.s.c.AssignmentConfigConsistencyTest    : No active profile set, falling back to 1 default profile: "default"
+2026-12-16T17:50:49.237+02:00  INFO 23740 --- [seat-capacity-service] [           main] com.scm4134.capacity.GrpcServer          : gRPC server listening on port 60379
+2026-12-16T17:50:49.245+02:00  INFO 23740 --- [seat-capacity-service] [           main] c.s.c.AssignmentConfigConsistencyTest    : Started AssignmentConfigConsistencyTest in 2.792 seconds (process running for 4.368)
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (C:\Users\hamza\.m2\repository\net\bytebuddy\byte-buddy-agent\1.14.19\byte-buddy-agent-1.14.19.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.805 s -- in com.scm4134.capacity.AssignmentConfigConsistencyTest
+[INFO] Running com.scm4134.capacity.CapacityServiceTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.036 s -- in com.scm4134.capacity.CapacityServiceTest
+[INFO] Running com.scm4134.capacity.SeatCapacityGrpcServiceTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.609 s -- in com.scm4134.capacity.SeatCapacityGrpcServiceTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 22, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ service-b-seat-capacity ---
+[INFO] Building jar: C:\Users\hamza\Desktop\SCM-4134\service-b-seat-capacity\target\service-b-seat-capacity.jar
+[INFO] 
+[INFO] --- spring-boot:3.3.5:repackage (repackage) @ service-b-seat-capacity ---
+[INFO] Replacing main artifact C:\Users\hamza\Desktop\SCM-4134\service-b-seat-capacity\target\service-b-seat-capacity.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to C:\Users\hamza\Desktop\SCM-4134\service-b-seat-capacity\target\service-b-seat-capacity.jar.original
+[INFO] 
+[INFO] ------------------< com.scm4134:service-a-enrolment >-------------------
+[INFO] Building service-a-enrolment 1.0.0                                 [4/4]
+[INFO]   from service-a-enrolment\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ service-a-enrolment ---
+[INFO] Deleting C:\Users\hamza\Desktop\SCM-4134\service-a-enrolment\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ service-a-enrolment ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ service-a-enrolment ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 27 source files with javac [debug parameters release 21] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ service-a-enrolment ---
+[INFO] skip non existing resourceDirectory C:\Users\hamza\Desktop\SCM-4134\service-a-enrolment\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ service-a-enrolment ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 8 source files with javac [debug parameters release 21] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ service-a-enrolment ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.scm4134.enrolment.CapacityClientTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.559 s -- in com.scm4134.enrolment.CapacityClientTest
+[INFO] Running com.scm4134.enrolment.EnrolmentRestApiTest
+17:50:59.291 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.scm4134.enrolment.EnrolmentRestApiTest]: EnrolmentRestApiTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+17:50:59.474 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.scm4134.enrolment.EnrolmentServiceApplication for test class com.scm4134.enrolment.EnrolmentRestApiTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.5)
+
+2026-12-16T17:51:00.214+02:00  INFO 12696 --- [enrolment-service] [           main] c.s.enrolment.EnrolmentRestApiTest       : Starting EnrolmentRestApiTest using Java 21.0.12 with PID 12696 (started by hamza in C:\Users\hamza\Desktop\SCM-4134\service-a-enrolment)
+2026-12-16T17:51:00.215+02:00  INFO 12696 --- [enrolment-service] [           main] c.s.enrolment.EnrolmentRestApiTest       : No active profile set, falling back to 1 default profile: "default"
+WARNING: A Java agent has been loaded dynamically (C:\Users\hamza\.m2\repository\net\bytebuddy\byte-buddy-agent\1.14.19\byte-buddy-agent-1.14.19.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+2026-12-16T17:51:03.827+02:00  WARN 12696 --- [enrolment-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.ws.config.annotation.DelegatingWsConfiguration' of type [org.springframework.ws.config.annotation.DelegatingWsConfiguration$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [annotationActionEndpointMapping] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2026-12-16T17:51:03.952+02:00  INFO 12696 --- [enrolment-service] [           main] .w.s.a.s.AnnotationActionEndpointMapping : Supporting [WS-Addressing August 2004, WS-Addressing 1.0]
+2026-12-16T17:51:04.595+02:00  INFO 12696 --- [enrolment-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+2026-12-16T17:51:04.628+02:00  INFO 12696 --- [enrolment-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-16T17:51:04.629+02:00  INFO 12696 --- [enrolment-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-12-16T17:51:04.780+02:00  INFO 12696 --- [enrolment-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-16T17:51:04.782+02:00  INFO 12696 --- [enrolment-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4545 ms
+2026-12-16T17:51:05.919+02:00  INFO 12696 --- [enrolment-service] [           main] o.s.ws.soap.saaj.SaajSoapMessageFactory  : Creating SAAJ 1.3 MessageFactory with SOAP 1.1 Protocol
+2026-12-16T17:51:06.898+02:00  INFO 12696 --- [enrolment-service] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-16T17:51:06.975+02:00  INFO 12696 --- [enrolment-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring TestDispatcherServlet ''
+2026-12-16T17:51:06.975+02:00  INFO 12696 --- [enrolment-service] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-16T17:51:06.977+02:00  INFO 12696 --- [enrolment-service] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-12-16T17:51:07.098+02:00  INFO 12696 --- [enrolment-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 60416 (http) with context path '/'
+2026-12-16T17:51:07.125+02:00  INFO 12696 --- [enrolment-service] [           main] c.s.enrolment.EnrolmentRestApiTest       : Started EnrolmentRestApiTest in 7.331 seconds (process running for 10.867)
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 8.978 s -- in com.scm4134.enrolment.EnrolmentRestApiTest
+[INFO] Running com.scm4134.enrolment.EnrolmentServiceTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.225 s -- in com.scm4134.enrolment.EnrolmentServiceTest
+[INFO] Running com.scm4134.enrolment.SecurityApiTest
+2026-12-16T17:51:08.306+02:00  INFO 12696 --- [enrolment-service] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.scm4134.enrolment.SecurityApiTest]: SecurityApiTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-16T17:51:08.310+02:00  INFO 12696 --- [enrolment-service] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.scm4134.enrolment.EnrolmentServiceApplication for test class com.scm4134.enrolment.SecurityApiTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.185 s -- in com.scm4134.enrolment.SecurityApiTest
+[INFO] Running com.scm4134.enrolment.SoapApiTest
+2026-12-16T17:51:08.497+02:00  INFO 12696 --- [enrolment-service] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.scm4134.enrolment.SoapApiTest]: SoapApiTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-16T17:51:08.503+02:00  INFO 12696 --- [enrolment-service] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.scm4134.enrolment.EnrolmentServiceApplication for test class com.scm4134.enrolment.SoapApiTest
+2026-12-16T17:51:08.830+02:00  INFO 12696 --- [enrolment-service] [o-auto-1-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring MessageDispatcherServlet 'messageDispatcherServlet'
+2026-12-16T17:51:08.830+02:00  INFO 12696 --- [enrolment-service] [o-auto-1-exec-1] o.s.w.t.http.MessageDispatcherServlet    : Initializing Servlet 'messageDispatcherServlet'
+2026-12-16T17:51:08.840+02:00  INFO 12696 --- [enrolment-service] [o-auto-1-exec-1] o.s.w.t.http.MessageDispatcherServlet    : Completed initialization in 10 ms
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.831 s -- in com.scm4134.enrolment.SoapApiTest
+[INFO] Running com.scm4134.enrolment.WebSocketApiTest
+2026-12-16T17:51:09.331+02:00  INFO 12696 --- [enrolment-service] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.scm4134.enrolment.WebSocketApiTest]: WebSocketApiTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-16T17:51:09.335+02:00  INFO 12696 --- [enrolment-service] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.scm4134.enrolment.EnrolmentServiceApplication for test class com.scm4134.enrolment.WebSocketApiTest
+2026-12-16T17:51:09.355+02:00  INFO 12696 --- [enrolment-service] [o-auto-1-exec-8] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-16T17:51:09.355+02:00  INFO 12696 --- [enrolment-service] [o-auto-1-exec-8] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-16T17:51:09.356+02:00  INFO 12696 --- [enrolment-service] [o-auto-1-exec-8] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.678 s -- in com.scm4134.enrolment.WebSocketApiTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 56, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ service-a-enrolment ---
+[INFO] Building jar: C:\Users\hamza\Desktop\SCM-4134\service-a-enrolment\target\service-a-enrolment.jar
+[INFO] 
+[INFO] --- spring-boot:3.3.5:repackage (repackage) @ service-a-enrolment ---
+[INFO] Replacing main artifact C:\Users\hamza\Desktop\SCM-4134\service-a-enrolment\target\service-a-enrolment.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to C:\Users\hamza\Desktop\SCM-4134\service-a-enrolment\target\service-a-enrolment.jar.original
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for scm-4134 1.0.0:
+[INFO] 
+[INFO] scm-4134 ........................................... SUCCESS [  0.155 s]
+[INFO] contracts .......................................... SUCCESS [  5.877 s]
+[INFO] service-b-seat-capacity ............................ SUCCESS [ 10.836 s]
+[INFO] service-a-enrolment ................................ SUCCESS [ 18.937 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  36.519 s
+[INFO] Finished at: 2026-12-16T17:51:11+02:00
+[INFO] ------------------------------------------------------------------------

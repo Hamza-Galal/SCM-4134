@@ -1,0 +1,46 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: enrolment-service
+  namespace: scm-4134
+  labels:
+    app: enrolment-service
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: enrolment-service
+  template:
+    metadata:
+      labels:
+        app: enrolment-service
+    spec:
+      containers:
+        - name: enrolment-service
+          image: scm-4134-enrolment-service:1.0.0
+          imagePullPolicy: IfNotPresent
+          ports:
+            - name: http
+              containerPort: 8080
+          env:
+            - name: CAPACITY_SERVICE_HOST
+              value: seat-capacity-service
+            - name: CAPACITY_SERVICE_PORT
+              value: "9090"
+            - name: JWT_SECRET
+              valueFrom:
+                secretKeyRef:
+                  name: scm-4134-jwt
+                  key: JWT_SECRET
+          readinessProbe:
+            httpGet:
+              path: /actuator/health
+              port: http
+            initialDelaySeconds: 20
+            periodSeconds: 5
+          livenessProbe:
+            httpGet:
+              path: /actuator/health
+              port: http
+            initialDelaySeconds: 45
+            periodSeconds: 10
